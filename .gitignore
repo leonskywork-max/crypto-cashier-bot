@@ -1,0 +1,27 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# runtime data
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# user-provided brand assets (logo, etc.)
+brand/
+
+# build
+dist/
+node_modules/
+
+# editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# os
+.DS_Store
+Thumbs.db

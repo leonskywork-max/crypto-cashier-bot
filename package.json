@@ -1,0 +1,26 @@
+{
+  "name": "crypto-cashier-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot that accepts crypto payments via CryptoBot Pay API. Branded invoice cards, share-to-client button, RUB→USDT auto-conversion by daily rate.",
+  "type": "module",
+  "license": "MIT",
+  "private": false,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.5.0",
+    "dotenv": "^16.4.5",
+    "grammy": "^1.32.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.11",
+    "@types/node": "^22.9.0",
+    "typescript": "^5.6.3"
+  }
+}

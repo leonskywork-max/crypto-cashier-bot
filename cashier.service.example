@@ -1,0 +1,18 @@
+[Unit]
+Description=Crypto Cashier Bot
+After=network.target
+
+[Service]
+Type=simple
+User=YOUR_USER
+WorkingDirectory=/path/to/crypto-cashier-bot
+EnvironmentFile=/path/to/crypto-cashier-bot/.env
+Environment=NODE_ENV=production
+ExecStart=/usr/bin/node /path/to/crypto-cashier-bot/dist/index.js
+Restart=on-failure
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
